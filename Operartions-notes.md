@@ -34,13 +34,14 @@
 - build environment based on node
 - apache:80 handles requests
 - legacy python server can go away
-- does not contain state (?)
+- does not persist state 
 
-#### additional configuration
-- circle-ci integration
-
-#### todo
-- needs ssl 
+## sprayer bot server
+- currently accessible under http://wallet.euro2.ee
+- distributes initial tokens to newly registered accounts upon request
+- github repo https://github.com/cryptofiat/sprayer-bot
+- does not persist state
+- java app:8090 handles request
 
 ## transfer info server
 - currently accessible under http://wallet.euro2.ee
