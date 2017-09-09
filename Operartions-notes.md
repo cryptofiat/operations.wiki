@@ -4,13 +4,6 @@
 
 # Managed services
 
-## Banking gateway
-- handles fiat-token conversion with external reserve bank
-- github repo https://github.com/cryptofiat/bank-gateway
-- java app with gradle build scripts
-- currently accessible under http://wallet.euro2.ee:9001
-- does not contain state (?)
-
 ## account-identity mapper
 - maps eeID accounts to eth blockchain accounts
 - github repo 
@@ -27,19 +20,21 @@
 - cronjob running CRL update
 
 ## wallet server
+- currently accessible under http://wallet.euro2.ee
 - exposes eth api to http endpoints, forwards client transactions to ethereum node and pays gas fees
 - github repo https://github.com/cryptofiat/wallet-server
 - java app with gradle build scripts
-- currently accessible under http://wallet.euro2.ee
 - java app:8080 handles requests for wallet server
+- does not contain state (?)
 
 ## wallet client
-- javascript app
+- currently accessible under http://wallet.euro2.ee
+- javascript app, statically served
 - github repo https://github.com/cryptofiat/wallet-client
 - build environment based on node
-- currently accessible under http://wallet.euro2.ee
 - apache:80 handles requests
 - legacy python server can go away
+- does not contain state (?)
 
 #### additional configuration
 - circle-ci integration
@@ -48,9 +43,16 @@
 - needs ssl 
 
 ## transfer info server
+- currently accessible under http://wallet.euro2.ee
 - decouples and stores transfer information readable only by sender and receiver
 - github repo https://github.com/cryptofiat/transfer-info
-- currently accessible under http://wallet.euro2.ee
 - referencestore go app:8000 handles requests for transfer info server
 - stores state in integrated leveldb under /home/ubuntu/referencestore 
-- apache:8080 handles (?)
+
+## banking gateway
+- currently accessible under http://wallet.euro2.ee, should go to https://teller.euro2.ee
+- handles fiat-token conversion with external reserve bank
+- github repo https://github.com/cryptofiat/bank-gateway
+- app:9001 handles requests for bank interaction
+- java app with gradle build scripts
+- stores state currently on file system, still in development
