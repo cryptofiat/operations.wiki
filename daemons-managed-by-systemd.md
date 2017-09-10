@@ -1,5 +1,27 @@
 All generic and custom service daemons in production should be run by systemd.
 
+# Current list of services
+
+wallet.euro2.ee
+- wallet-server
+- reference-store
+- sprayer-bot
+- mysql
+- apache
+
+id.euro2.ee
+- account-identity-mapper
+- mysql
+- apache
+
+parity-big.euro2.ee
+- parity
+
+teller.euro2.ee
+- banking-gateway
+
+# HOWTO manage a service via systemd
+
 - create a service configuration file in `/etc/systemd/system/`
 
     `touch repo-name.service`
