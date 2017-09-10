@@ -1,7 +1,5 @@
 All generic and custom service daemons in production should be run by systemd.
 
-# howto manage via systemd
-
 - create a service configuration file in `/etc/systemd/system/`
 
     `touch repo-name.service`
