@@ -1,5 +1,5 @@
 # External dependencies
-- 52.211.157.152 is whitelisted for SK ldap service access
+- 52.211.157.152 (currently bound to id.euro2.ee) is whitelisted for SK ldap service access
 - newrelic account
 
 # Managed services
