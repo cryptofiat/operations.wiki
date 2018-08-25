@@ -7,7 +7,7 @@
 ## account-identity mapper
 - maps eeID accounts to eth blockchain accounts
 - github repo 
-- stores state in MySQL data base on same instance
+- stores state in MySQL data base on same instance, contains encrypted account keys
 - stores certificate revocation list of eeID
 - java app with gradle build scripts
 - apache:443 acts as proxy to java app:8009 for id requests
