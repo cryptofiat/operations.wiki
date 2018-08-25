@@ -1,12 +1,17 @@
 # found keys/credentials by instance
 
-## banking-gateway.euro2.ee
+## bank-gateway.euro2.ee
 
-- /home/ubuntu/euro2-lhv.key
+- (needs automation) /opt/bank-gateway/lhv.jks
+- (needs automation) /home/bank-gateway/.reserve.key
+
+## sprayer-bot.euro2.ee
+
+- (needs automation) /home/sprayer-bot/.Sprayer.key
+
 
 ## wallet.euro2.ee
 
-- /home/ubuntu/.Sprayer.key
 - /home/ubuntu/.WalletServerSponsor.key
 
 ## id.euro2.ee
