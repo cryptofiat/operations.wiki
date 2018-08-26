@@ -12,14 +12,14 @@
 
 ## wallet.euro2.ee
 
-- /home/ubuntu/.WalletServerSponsor.key
+- (needs automation) /home/ubuntu/.WalletServerSponsor.key
 
 ## id.euro2.ee
 
-- /home/ubuntu/.AccountApprover.key
-- /home/ubuntu/official_private.key (?)
-- /home/ubuntu/.ParityNodeAuthCreds
-- /home/ubuntu/account-identity.legacy/[live_keys, test_keys]
+- (needs automation) /home/ubuntu/.AccountApprover.key
+- (needs automation) /home/ubuntu/official_private.key (?)
+- (needs automation) /home/ubuntu/.ParityNodeAuthCreds
+- (needs automation) /home/ubuntu/account-identity.legacy/[live_keys, test_keys]
 
 # credentials
 
